@@ -1,0 +1,15 @@
+<section class="pagination">
+    <% if(currentpage!= 1 && prevpage !== 1){ %>
+        <a href="?page=1">1</a>
+    <% } %>
+    <% if(hasprevpage){ %>
+        <a href="?page=<%=prevpage%>"><%=prevpage%></a>
+    <% } %>
+        <a href="?page=<%=currentpage%>" class="active"><%=currentpage%></a>
+    <% if(hasnextpage){ %>
+        <a href="?page=<%=nextpage%>"><%=nextpage%></a>
+    <% } %>
+    <% if(currentpage!== lastpage && nextpage !== lastpage){ %>
+        <a href="?page=<%=lastpage%>"><%=lastpage%></a>
+    <% } %>
+</section>
